@@ -1,4 +1,0 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": { "namespace": "android_app", "package_name": "ca.sjediza.money.test", "sha256_cert_fingerprints": ["CA:B0:9A:96:CA:3D:41:2F:00:A6:E0:FC:7E:3F:EC:DF:94:FC:2D:1F:FB:C2:74:06:0D:03:94:C7:DE:16:C7:23"] }
-}]
